@@ -3,7 +3,7 @@ const CV = {
   name: "Adnan Widyatma",
   tagline: "Telecommunication Engineering Student | Network & Systems Enthusiast",
   photo: "assets/images/foto.jpg",
-  cv: "", // TODO: ISI DI SINI (contoh: "assets/cv-adnan-widyatma.pdf", tanpa HP/alamat/NIM)
+  cv: "assets/cv-adnan-widyatma.pdf", // TODO: ISI DI SINI (contoh: "assets/cv-adnan-widyatma.pdf", tanpa HP/alamat/NIM)
   email: ["adnanwidyatma10", "gmail.com"], // dipisah agar tidak mudah di-scrape bot
   github: "https://github.com/AdnanWidyatma",
   about: "Mahasiswa D4 Teknik Telekomunikasi Politeknik Negeri Semarang angkatan 2023 yang tertarik pada jaringan dan komputer. Teliti, tepat waktu, dan senang troubleshooting.",
