@@ -6,7 +6,7 @@ Website CV pribadi bertema **Network Operations Center** (gelap bergaya terminal
 - Hero dengan animasi mengetik, foto hexagon, status online berkedip, dan latar topologi jaringan
 - Section About, Education, Skills (tab Technical/Soft + progress bar), Experience (kartu expand), Projects (filter + modal), Certificates (lightbox + panah), Contact (form mailto)
 - Terminal mini interaktif: `help`, `about`, `skills`, `projects`, `contact`, `clear`
-- Dark/light mode (tersimpan di localStorage), navbar sticky, progress scroll, tombol back-to-top
+- Dark/light mode , navbar sticky, progress scroll, tombol back-to-top
 - Responsif 360px sampai desktop, mendukung `prefers-reduced-motion`
 
 ## Teknologi
@@ -25,17 +25,3 @@ personal-digital-cv/
 └── README.md
 ```
 
-## Menjalankan lokal
-Buka `index.html` di browser, atau jalankan server sederhana:
-```
-python -m http.server 8000
-```
-lalu buka http://localhost:8000
-
-## Deploy ke Vercel
-1. Push repository ke GitHub (Public).
-2. Di vercel.com pilih **Add New > Project**, impor repository `personal-digital-cv`.
-3. Framework Preset: **Other**, tanpa build command. Klik **Deploy**.
-
-## Dibuat dengan vibe coding
-Website ini dibuat dengan metode vibe coding (pengembangan dibantu AI) memakai **Claude** (Anthropic).
